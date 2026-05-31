@@ -79,7 +79,7 @@ export default function OnboardingScreen() {
 				{/* Get Started Button */}
 				<Pressable
 					onPress={() => {
-						router.back();
+						router.push('/(auth)/sign-up');
 					}}
 					style={({ pressed }) => ({
 						backgroundColor: pressed ? '#5B3BF6' : '#6C4EF5',
@@ -90,9 +90,7 @@ export default function OnboardingScreen() {
 						paddingVertical: 16,
 						marginBottom: 16,
 					})}>
-					<Text className="btn-primary-text mr-2 text-lg">
-						Get Started
-					</Text>
+					<Text className="btn-primary-text mr-2 text-lg">Get Started</Text>
 					<Ionicons
 						name="chevron-forward"
 						size={22}

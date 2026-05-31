@@ -16,8 +16,7 @@ Three custom events, captured at these moments:
 2. lesson_started — fires when the lesson screen mounts and the user begins the lesson.
    Properties: { lesson_id: string, language: string, lesson_number: number }
 
-4. lesson_abandoned — fires when the user exits a lesson before lesson_completed fires (back navigation, screen unmount before completion).
-   Properties: { lesson_id: string, time_into_lesson_seconds: number, last_question_index: number }
+4. lesson_abandoned — fires when the user exits a lesson before lesson_completed fires (back navigation, screen unmount before completion).   Properties: { lesson_id: string, time_into_lesson_seconds: number, last_question_index: number }
 
 
 Implementation rules:
